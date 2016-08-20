@@ -75,7 +75,7 @@ Esta clase representa todo lo que es posible calcular a partir de imágenes rast
 Esta clase facilita el recorrer un árbol de directorios a partir de un directorio tope o inicial, con el fin de encontrar todas las imágenes con extensión ".tif" o la extensión que se desee (se debe modificar el código fuente). Para finalmente guardar todas las direcciones encontradas en una lista de python. Sus métodos son:
 
 * `__init__(path)` Este método es el constructor de la clase, cuando se hace una referencia es necesario entregarle a la clase la dirección inicial o tope (path) desde la cual se realizara la recursividad del árbol de directorios.
-Ejemplo: `a = listDirMaker("D:\) Buscara desde el disco D: hacia adentro.
+Ejemplo: `a = listDirMaker("D:\)` Buscara desde el disco D: hacia adentro.
 
 * `walktree(top, callback)` Este método realiza la recursividad y reporta mediante los ficheros encontrados según los parámetros descritos anteriormente (si son imágenes tif, entonces reportara cada vez que encuentre una). Necesita el directorio inicial o tope, y un método que le permita realizar los reportes.
 
