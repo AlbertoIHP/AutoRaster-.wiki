@@ -89,7 +89,6 @@ Ejemplo: `a = listDirMaker("D:\)` Buscara desde el disco D: hacia adentro.
 
 A modo de ejemplo, gracias a las clases descritas anteriormente fue posible construir un script el cual procesa automáticamente todas las imágenes encontradas en un directorio dado por el programador. Para posteriormente también de manera automática realizar el calculo TOA, NDVI y NDII. A cada una de estas imágenes respectivamente siguiendo una serie de patrones definidos por el programador.
 
-`try:
 		totalArchivos = listDirMaker("D:\IMAGENES LANDSAT\Imagenes").getdirList()
 		print "Se encontraron ",totalArchivos.__len__(),"imagenes raster."
 		lastRaster = ""
@@ -137,7 +136,5 @@ A modo de ejemplo, gracias a las clases descritas anteriormente fue posible cons
 				
 			print indice," de ",totalArchivos.__len__()," completados"	
 			lastRaster = currentRaster
-			#print totalArchivos[indice]
 		
-		
-	except OSError:`
+	
